@@ -1,0 +1,9 @@
+dataset,symbol,meaning,count,probability,huffman_code,huffman_length,shannon_fano_code,shannon_fano_length
+Grouped sensor states,N,Normal,70,0.7,1,1,0,1
+Grouped sensor states,W,Warning,20,0.2,01,2,10,2
+Grouped sensor states,A,Alert,7,0.07,001,3,110,3
+Grouped sensor states,F,Fault,3,0.03,000,3,111,3
+Shuffled same histogram,N,Normal,70,0.7,1,1,0,1
+Shuffled same histogram,W,Warning,20,0.2,01,2,10,2
+Shuffled same histogram,A,Alert,7,0.07,001,3,110,3
+Shuffled same histogram,F,Fault,3,0.03,000,3,111,3

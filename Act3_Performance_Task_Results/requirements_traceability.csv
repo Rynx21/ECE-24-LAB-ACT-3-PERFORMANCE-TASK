@@ -1,0 +1,9 @@
+requirement,evidence
+Scenario and source probabilities,performance_task_report.md; entropy_probability_results.csv
+"Entropy, redundancy, spectra, channel response, capacity",entropy_probability_results.csv; channel_capacity_results.csv; signal_noise_level_results.csv; spectrum_filter_results.csv; plots/01_entropy_and_capacity.png; plots/02_signal_noise_channel_spectra.png; plots/02a_signal_noise_level_sweep.png
+Three or more source-coding methods and codebooks,source_coding_comparison.csv; source_codebooks.csv; encoded_bitstreams.txt
+"Two or more channel-coding methods, BER, overhead",channel_coding_results.csv; plots/04_channel_coding_ber.png
+"End-to-end coding, modulation, channel, decoding and recovery",end_to_end_results.csv; bpsk_qpsk_end_to_end_comparison.csv; plots/06_end_to_end_results.png
+At least four varied parameters,source_parameter_sweep.csv; channel_coding_results.csv; modulation_ber_results.csv; filtered_channel_parameter_results.csv
+"Final design, evaluation and recommendations",performance_task_report.md
+Plots and simulation results,plots/*.png; CSV files

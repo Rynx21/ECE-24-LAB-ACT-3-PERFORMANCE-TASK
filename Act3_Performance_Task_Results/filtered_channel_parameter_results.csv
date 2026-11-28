@@ -1,0 +1,4 @@
+scheme,channel_code,ebn0_db,channel_model,cutoff_symbol_rate_ratio,source_bits,channel_coded_bits,modulated_symbols,bits_per_symbol,channel_code_rate,coded_stream_ber,decoded_source_ber,crc_valid,link_success
+QPSK,"Hamming (7,4)",12.0,AWGN + low-pass,0.25,4200,7350,3675,2,0.5714285714285714,0.0454421768707483,0.05142857142857143,,False
+QPSK,"Hamming (7,4)",12.0,AWGN + low-pass,0.5,4200,7350,3675,2,0.5714285714285714,0.0,0.0,,True
+QPSK,"Hamming (7,4)",12.0,AWGN + low-pass,1.5,4200,7350,3675,2,0.5714285714285714,0.0,0.0,,True

@@ -1,0 +1,4 @@
+distribution,p_N,p_W,p_A,p_F,entropy_bits_per_symbol,maximum_entropy_bits_per_symbol,normalized_redundancy_percent
+Monitoring baseline,0.7,0.2,0.07,0.03,1.2449087393701086,2.0,37.75456303149457
+Highly skewed,0.9,0.05,0.03,0.02,0.6175431233120147,2.0,69.12284383439926
+Uniform,0.25,0.25,0.25,0.25,2.0,2.0,0.0

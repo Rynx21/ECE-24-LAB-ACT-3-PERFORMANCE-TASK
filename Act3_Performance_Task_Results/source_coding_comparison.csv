@@ -1,0 +1,12 @@
+dataset,source_symbols,alphabet_size,observed_entropy_bits_per_symbol,technique,encoded_bits,reference_bits,average_bits_per_symbol,compression_ratio_reference_over_encoded,saving_percent_vs_reference,decoding_exact,notes,source_samples,bits_per_sample,quantization_levels,mean_squared_quantization_error_celsius_squared
+Grouped sensor states,100,4,1.2449087393701086,Fixed-width,200,200,2.0,1.0,0.0,True,Lossless fixed-width reference,,,,
+Grouped sensor states,100,4,1.2449087393701086,RLE,36,200,0.36,5.555555555555555,82.0,True,4 runs; 2-bit symbol + 7-bit run count,,,,
+Grouped sensor states,100,4,1.2449087393701086,Huffman,140,200,1.4,1.4285714285714286,30.000000000000004,True,Lossless prefix code,,,,
+Grouped sensor states,100,4,1.2449087393701086,Shannon-Fano,140,200,1.4,1.4285714285714286,30.000000000000004,True,Lossless prefix code,,,,
+Shuffled same histogram,100,4,1.2449087393701086,Fixed-width,200,200,2.0,1.0,0.0,True,Lossless fixed-width reference,,,,
+Shuffled same histogram,100,4,1.2449087393701086,RLE,396,200,3.96,0.5050505050505051,-98.0,True,44 runs; 2-bit symbol + 7-bit run count,,,,
+Shuffled same histogram,100,4,1.2449087393701086,Huffman,140,200,1.4,1.4285714285714286,30.000000000000004,True,Lossless prefix code,,,,
+Shuffled same histogram,100,4,1.2449087393701086,Shannon-Fano,140,200,1.4,1.4285714285714286,30.000000000000004,True,Lossless prefix code,,,,
+Temperature samples associated with state sequence,,,,PCM 2-bit,200,,,,,False,Quantized reconstruction; higher bit depth reduces error but increases bitstream length.,100,2,4,2.1927638698194745
+Temperature samples associated with state sequence,,,,PCM 4-bit,400,,,,,False,Quantized reconstruction; higher bit depth reduces error but increases bitstream length.,100,4,16,0.13985912153572333
+Temperature samples associated with state sequence,,,,PCM 8-bit,800,,,,,False,Quantized reconstruction; higher bit depth reduces error but increases bitstream length.,100,8,256,0.0005360279555603205

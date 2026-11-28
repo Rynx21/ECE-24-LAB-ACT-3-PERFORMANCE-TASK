@@ -1,0 +1,3 @@
+scheme,ebn0_db,channel_model,cutoff_symbol_rate_ratio,bits_per_symbol,transmitted_symbols,coded_bit_ber,decoded_source_ber,message_recovered,information_throughput_bps
+BPSK,12.0,AWGN + low-pass,1.5,1,245,0.0,0.0,True,816.3265306122449
+QPSK,12.0,AWGN + low-pass,1.5,2,123,0.0,0.0,True,1626.0162601626016
